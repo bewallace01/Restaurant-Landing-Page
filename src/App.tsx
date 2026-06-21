@@ -192,6 +192,9 @@ const RestaurantPartnerMoneyProblemsPage = lazy(() =>
 const RestaurantMenuEngineeringPage = lazy(() =>
   import('./pages/RestaurantMenuEngineeringPage').then((m) => ({ default: m.RestaurantMenuEngineeringPage }))
 );
+const RestaurantInventoryManagementTipsPage = lazy(() =>
+  import('./pages/RestaurantInventoryManagementTipsPage').then((m) => ({ default: m.RestaurantInventoryManagementTipsPage }))
+);
 
 function App() {
   return (
@@ -266,6 +269,7 @@ function App() {
             <Route path="/blog/page/:page" element={<BlogIndexPage />} />
             <Route path="/blog/page" element={<Navigate to="/blog" replace />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
+            <Route path="/restaurant-inventory-management-tips" element={<RestaurantInventoryManagementTipsPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
